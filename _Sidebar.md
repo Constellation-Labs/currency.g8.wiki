@@ -1,3 +1,3 @@
-- Versions
--- v2.0.1
--- v2.0.0-alpha.18
+* Versions
+** v2.0.1
+** v2.0.0-alpha.18
