@@ -1,7 +1,5 @@
 ## [Home](/wiki)
 
-# Upgrade Guide
-
 ## __Versions__
 
 [v2.1.0](/wiki/V2.1.0)
